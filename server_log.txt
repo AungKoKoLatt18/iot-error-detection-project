@@ -1,0 +1,399 @@
+
+[22:29:46] ===== packet #1 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Bit Flip
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR<42
+                                      ^  
+      operation : flipped bit b0 of char #20: '=' (00111101) -> '<' (00111100)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR<42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Substitution
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : WEMP=28.5;HUM=65;AIR=42
+                  ^                      
+      operation : replaced char #0: 'T' (01010100) -> 'W' (01010111)
+      FORWARDED : SENSOR01|WEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Insertion
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.p5;HUM=65;AIR=42
+                          ^
+      operation : inserted 'p' (01110000) at position #8; length 23 -> 24
+      FORWARDED : SENSOR01|TEMP=28.p5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[22:33:34] ===== packet #1 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=16.4;HUM=91;AIR=111|PARITY:1;2DPARITY:110011001100010110111111_00011111;HAMMING:83A2ED0EBFC4AE4DF909EDDD
+
+[22:37:35] ===== packet #1 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[22:41:10] ===== packet #1 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[22:41:24] ===== packet #2 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=34.4;HUM=77;AIR=73|PARITY:0;2DPARITY:11001010110001111011110_00100010;HAMMING:83A2E6BEBFC4AECCF909EC6
+  --- injection: Bit Flip
+      original  : TEMP=34.4;HUM=77;AIR=73
+      corrupted : TEMP=34.4;HUM=w7;AIR=73
+                                ^        
+      operation : flipped bit b6 of char #14: '7' (00110111) -> 'w' (01110111)
+      FORWARDED : SENSOR01|TEMP=34.4;HUM=w7;AIR=73|PARITY:0;2DPARITY:11001010110001111011110_00100010;HAMMING:83A2E6BEBFC4AECCF909EC6
+
+[22:42:20] ===== packet #3 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=15.5;HUM=55;AIR=45|PARITY:1;2DPARITY:11001100010001001011110_00100101;HAMMING:83A2ED7E7FC4AE77F909EB7
+  --- injection: Character Substitution
+      original  : TEMP=15.5;HUM=55;AIR=45
+      corrupted : TEMP=15.5;HUM=55CAIR=45
+                                  ^      
+      operation : replaced char #16: ';' (00111011) -> 'C' (01000011)
+      FORWARDED : SENSOR01|TEMP=15.5;HUM=55CAIR=45|PARITY:1;2DPARITY:11001100010001001011110_00100101;HAMMING:83A2ED7E7FC4AE77F909EB7
+
+[22:42:51] ===== packet #4 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[22:43:01] ===== packet #5 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=32.3;HUM=36;AIR=33|PARITY:0;2DPARITY:11001010010001001011100_00100010;HAMMING:83A2E6AE6FC4AE60F909E66
+  --- injection: No Error (error-free)
+      original  : TEMP=32.3;HUM=36;AIR=33
+      corrupted : TEMP=32.3;HUM=36;AIR=33
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=32.3;HUM=36;AIR=33|PARITY:0;2DPARITY:11001010010001001011100_00100010;HAMMING:83A2E6AE6FC4AE60F909E66
+
+[22:44:23] ===== packet #6 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[23:02:51] ===== packet #1 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=34.6;HUM=48;AIR=104|PARITY:0;2DPARITY:110010100100011110111101_00011101;HAMMING:83A2E6BE0FC4AEB8F909ED1B
+  --- injection: No Error (error-free)
+      original  : TEMP=34.6;HUM=48;AIR=104
+      corrupted : TEMP=34.6;HUM=48;AIR=104
+                                          
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=34.6;HUM=48;AIR=104|PARITY:0;2DPARITY:110010100100011110111101_00011101;HAMMING:83A2E6BE0FC4AEB8F909ED1B
+
+[23:04:59] ===== packet #2 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Bit Flip
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=2<.5;HUM=65;AIR=42
+                        ^                
+      operation : flipped bit b2 of char #6: '8' (00111000) -> '<' (00111100)
+      FORWARDED : SENSOR01|TEMP=2<.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Substitution
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;OUM=65;AIR=42
+                            ^            
+      operation : replaced char #10: 'H' (01001000) -> 'O' (01001111)
+      FORWARDED : SENSOR01|TEMP=28.5;OUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Insertion
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.q5;HUM=65;AIR=42
+                          ^
+      operation : inserted 'q' (01110001) at position #8; length 23 -> 24
+      FORWARDED : SENSOR01|TEMP=28.q5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[23:06:29] ===== packet #3 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=35.0;HUM=21;AIR=65|PARITY:1;2DPARITY:11001000010001111011100_00100011;HAMMING:83A2E67E1FC4AEADF909E07
+  --- injection: Character Insertion
+      original  : TEMP=35.0;HUM=21;AIR=65
+      corrupted : TEMTP=35.0;HUM=21;AIR=65
+                     ^
+      operation : inserted 'T' (01010100) at position #3; length 23 -> 24
+      FORWARDED : SENSOR01|TEMTP=35.0;HUM=21;AIR=65|PARITY:1;2DPARITY:11001000010001111011100_00100011;HAMMING:83A2E67E1FC4AEADF909E07
+
+[23:06:40] ===== packet #4 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Substitution
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;rUM=65;AIR=42
+                            ^            
+      operation : replaced char #10: 'H' (01001000) -> 'r' (01110010)
+      FORWARDED : SENSOR01|TEMP=28.5;rUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[23:06:50] ===== packet #5 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Insertion
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : vTEMP=28.5;HUM=65;AIR=42
+                  ^
+      operation : inserted 'v' (01110110) at position #0; length 23 -> 24
+      FORWARDED : SENSOR01|vTEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[23:07:03] ===== packet #6 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[23:07:16] ===== packet #7 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Bit Flip
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28&5;HUM=65;AIR=42
+                         ^               
+      operation : flipped bit b3 of char #7: '.' (00101110) -> '&' (00100110)
+      FORWARDED : SENSOR01|TEMP=28&5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[23:34:44] ===== packet #1 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Bit Flip
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR<42
+                                      ^  
+      operation : flipped bit b0 of char #20: '=' (00111101) -> '<' (00111100)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR<42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Substitution
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : WEMP=28.5;HUM=65;AIR=42
+                  ^                      
+      operation : replaced char #0: 'T' (01010100) -> 'W' (01010111)
+      FORWARDED : SENSOR01|WEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Insertion
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.p5;HUM=65;AIR=42
+                          ^
+      operation : inserted 'p' (01110000) at position #8; length 23 -> 24
+      FORWARDED : SENSOR01|TEMP=28.p5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[23:40:32] ===== packet #1 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[23:44:16] ===== packet #2 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Bit Flip
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5{HUM=65;AIR=42
+                           ^             
+      operation : flipped bit b6 of char #9: ';' (00111011) -> '{' (01111011)
+      FORWARDED : SENSOR01|TEMP=28.5{HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[23:48:33] ===== packet #3 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Substitution
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TMMP=28.5;HUM=65;AIR=42
+                   ^                     
+      operation : replaced char #1: 'E' (01000101) -> 'M' (01001101)
+      FORWARDED : SENSOR01|TMMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[23:49:09] ===== packet #4 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Insertion
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=6Q5;AIR=42
+                                 ^
+      operation : inserted 'Q' (01010001) at position #15; length 23 -> 24
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=6Q5;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[23:49:37] ===== packet #5 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Bit Flip
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AHR=42
+                                    ^    
+      operation : flipped bit b0 of char #18: 'I' (01001001) -> 'H' (01001000)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AHR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Substitution
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.u;HUM=65;AIR=42
+                          ^              
+      operation : replaced char #8: '5' (00110101) -> 'u' (01110101)
+      FORWARDED : SENSOR01|TEMP=28.u;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Insertion
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=k42
+                                       ^
+      operation : inserted 'k' (01101011) at position #21; length 23 -> 24
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=k42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[00:03:47] ===== packet #1 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[00:04:23] ===== packet #2 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[00:05:08] ===== packet #1 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[00:05:20] ===== packet #2 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Bit Flip
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;IIR=42
+                                   ^     
+      operation : flipped bit b3 of char #17: 'A' (01000001) -> 'I' (01001001)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;IIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[00:05:37] ===== packet #3 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Substitution
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5YHUM=65;AIR=42
+                           ^             
+      operation : replaced char #9: ';' (00111011) -> 'Y' (01011001)
+      FORWARDED : SENSOR01|TEMP=28.5YHUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[00:05:52] ===== packet #4 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Insertion
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;gHUM=65;AIR=42
+                            ^
+      operation : inserted 'g' (01100111) at position #10; length 23 -> 24
+      FORWARDED : SENSOR01|TEMP=28.5;gHUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[00:06:11] ===== packet #5 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Bit Flip
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=08.5;HUM=65;AIR=42
+                       ^                 
+      operation : flipped bit b1 of char #5: '2' (00110010) -> '0' (00110000)
+      FORWARDED : SENSOR01|TEMP=08.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Substitution
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=6K;AIR=42
+                                 ^       
+      operation : replaced char #15: '5' (00110101) -> 'K' (01001011)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=6K;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Insertion
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMPr=28.5;HUM=65;AIR=42
+                      ^
+      operation : inserted 'r' (01110010) at position #4; length 23 -> 24
+      FORWARDED : SENSOR01|TEMPr=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[00:50:48] ===== packet #6 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Bit Flip
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=64;AIR=42
+                                 ^       
+      operation : flipped bit b0 of char #15: '5' (00110101) -> '4' (00110100)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=64;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Substitution
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=2m.5;HUM=65;AIR=42
+                        ^                
+      operation : replaced char #6: '8' (00111000) -> 'm' (01101101)
+      FORWARDED : SENSOR01|TEMP=2m.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Insertion
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=F42
+                                       ^
+      operation : inserted 'F' (01000110) at position #21; length 23 -> 24
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=F42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+
+[00:59:57] ===== packet #1 from SENSOR01 =====
+  RECEIVED  : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: No Error (error-free)
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=42
+                                         
+      operation : no corruption applied (error-free transmission)
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Bit Flip
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HWM=65;AIR=42
+                             ^           
+      operation : flipped bit b1 of char #11: 'U' (01010101) -> 'W' (01010111)
+      FORWARDED : SENSOR01|TEMP=28.5;HWM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Substitution
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5xHUM=65;AIR=42
+                           ^             
+      operation : replaced char #9: ';' (00111011) -> 'x' (01111000)
+      FORWARDED : SENSOR01|TEMP=28.5xHUM=65;AIR=42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA
+  --- injection: Character Insertion
+      original  : TEMP=28.5;HUM=65;AIR=42
+      corrupted : TEMP=28.5;HUM=65;AIR=B42
+                                       ^
+      operation : inserted 'B' (01000010) at position #21; length 23 -> 24
+      FORWARDED : SENSOR01|TEMP=28.5;HUM=65;AIR=B42|PARITY:1;2DPARITY:11001110010001001011111_00101111;HAMMING:83A2EA8E7FC4AE07F909EBA

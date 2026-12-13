@@ -1,0 +1,41 @@
+
+IOT ERROR DETECTION PROJECT
+TEST RESULTS
+
+Original Sensor Data:
+TEMP=28.5;HUM=65;AIR=42
+
+1. NO ERROR
+Parity Bit: DATA OK
+2D Parity: DATA OK
+Hamming Code: DATA OK
+Correction: Not required
+
+2. BIT FLIP
+Corrupted Data: TEMP=28.5{HUM=65;AIR=42
+Parity Bit: DATA CORRUPTED
+2D Parity: DATA CORRUPTED
+Hamming Code: DATA CORRUPTED
+Correction: Corrected successfully
+
+3. CHARACTER SUBSTITUTION
+Corrupted Data: TEMP=28.u;HUM=65;AIR=42
+Parity Bit: DATA CORRUPTED
+2D Parity: DATA CORRUPTED
+Hamming Code: DATA CORRUPTED
+Correction: Corrected successfully
+Note: This particular substitution involved a single-bit change.
+
+4. CHARACTER INSERTION
+Corrupted Data: TEMP=28.5;HUM=65;AIR=k42
+Parity Bit: DATA CORRUPTED
+2D Parity: DATA CORRUPTED
+Hamming Code: DATA CORRUPTED
+Correction: NOT CORRECTABLE
+
+CONCLUSION
+All three detection methods identified the tested
+corrupted packets. The No Error test passed all
+detection methods. Hamming and 2D Parity corrected
+the tested single-bit errors, while the inserted
+character caused a frame-length mismatch.
